@@ -26,13 +26,17 @@ export function CTA() {
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <button className="flex items-center gap-3.5 bg-white text-brand-blue-950 px-8 py-4.5 rounded-2xl font-bold hover:bg-slate-50 transition-colors w-full sm:w-auto justify-center shadow-lg hover:shadow-brand-blue-800/20 hover:-translate-y-0.5 duration-200">
+            <a 
+              href="https://github.com/mjmodlab/SBP/raw/refs/heads/main/SBP_1.0.0.apk"
+              download
+              className="flex items-center gap-3.5 bg-white text-brand-blue-950 px-8 py-4.5 rounded-2xl font-bold hover:bg-slate-50 transition-colors w-full sm:w-auto justify-center shadow-lg hover:shadow-brand-blue-800/20 hover:-translate-y-0.5 duration-200"
+            >
               <Play className="w-6 h-6 fill-brand-pink-600 text-brand-pink-600 stroke-0" />
               <div className="text-left font-sans">
                 <div className="text-[10px] uppercase leading-none opacity-80 mb-1.5 font-bold tracking-wider">Android App Download</div>
                 <div className="text-base leading-none text-brand-blue-900 font-extrabold">গুগল প্লে স্টোর</div>
               </div>
-            </button>
+            </a>
             
             <button className="flex items-center gap-3.5 bg-brand-blue-800 border border-brand-blue-700 hover:bg-brand-blue-700 hover:border-brand-blue-600 text-white px-8 py-4.5 rounded-2xl font-bold transition-all w-full sm:w-auto justify-center shadow-md hover:-translate-y-0.5 duration-200">
               <Apple className="w-7 h-7 fill-white" />
