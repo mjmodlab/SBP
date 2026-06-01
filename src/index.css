@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Bengali", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* SBP Logo Brand Colors */
+  --color-brand-blue-50: #f0f4ff;
+  --color-brand-blue-100: #e4ebff;
+  --color-brand-blue-200: #cddaff;
+  --color-brand-blue-300: #a7bfff;
+  --color-brand-blue-400: #7a9cff;
+  --color-brand-blue-500: #4971ff;
+  --color-brand-blue-600: #294af5;
+  --color-brand-blue-700: #1b34e4;
+  --color-brand-blue-800: #1b2eb7;
+  --color-brand-blue-900: #1F3E90; /* Exact logo dark blue */
+  --color-brand-blue-950: #122154;
+
+  --color-brand-pink-50: #fdf2f5;
+  --color-brand-pink-100: #fce6ec;
+  --color-brand-pink-200: #fad1dc;
+  --color-brand-pink-300: #f6b1c4;
+  --color-brand-pink-400: #f187a5;
+  --color-brand-pink-500: #ec5d86;
+  --color-brand-pink-600: #ED3F6E; /* Exact logo pink/red */
+  --color-brand-pink-700: #ce194c;
+  --color-brand-pink-800: #ad1743;
+  --color-brand-pink-900: #91173b;
+  --color-brand-pink-950: #51071c;
+}

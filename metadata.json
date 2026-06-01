@@ -1,0 +1,6 @@
+{
+  "name": "SBP Landing Page",
+  "description": "App download landing page for Smart Business Partner (SBP) targeting Bangladeshi businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
