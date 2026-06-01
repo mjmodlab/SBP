@@ -27,7 +27,7 @@ export function CTA() {
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a 
-              href="https://github.com/mjmodlab/SBP/raw/refs/heads/main/SBP_1.0.0.apk"
+              href="https://github.com/mjmodlab/sbp-app/raw/refs/heads/main/SBP_1.0.0.apk"
               download
               className="flex items-center gap-3.5 bg-white text-brand-blue-950 px-8 py-4.5 rounded-2xl font-bold hover:bg-slate-50 transition-colors w-full sm:w-auto justify-center shadow-lg hover:shadow-brand-blue-800/20 hover:-translate-y-0.5 duration-200"
             >
